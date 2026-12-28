@@ -1,0 +1,3 @@
+module.exports=[(()=>{"use strict";return[60168,a=>{var b=a.i(7997),c=a.i(48585);a.s(["default",0,function(){return(0,b.jsx)(c.NurQuestApp,{})}])},57835,a=>{let b=(0,a.i(11857).registerClientReference)(function(){throw Error("Attempted to call NurQuestApp() from the server but NurQuestApp is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.")},"[project]/src/components/NurQuestApp.tsx","NurQuestApp");a.s(["NurQuestApp",0,b])},48585,a=>{var b=a.i(57835);a.n(b)}]})(),28004,function(a){a.n(a.i(60168))}];
+
+//# sourceMappingURL=src_1a-oar6ayev2s._.js.map
